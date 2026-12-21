@@ -23,7 +23,7 @@
 ## 🔮 Projetos
 
 - [Estacionamento Inteligente](https://github.com/Neliza96/estacionamento-inteligente): sistema em Java com interface gráfica
-- [Tela de login Emoney](https://github.com/Neliza96/Fintech): HTML, CSS e Bootstrap
+- [Tela de login Emoney](https://github.com/Neliza96/tela-login-emoney): HTML, CSS e Bootstrap
 
 ## 💌 Contato
 
