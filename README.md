@@ -13,7 +13,12 @@
 
 ## 🪻 Tecnologias
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql,js,html,css,bootstrap,aws&theme=dark" alt="Tecnologias"/>
+![Python](https://img.shields.io/badge/Python-4361ee?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-7b2cbf?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-f72585?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-4cc9f0?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-9d4edd?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-ff70a6?style=for-the-badge&logo=css&logoColor=white)
 
 ## 🔮 Projetos
 
