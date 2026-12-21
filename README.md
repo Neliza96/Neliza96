@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4cc9f0,50:7b2cbf,100:f72585&height=160&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4cc9f0,50:7b2cbf,100:f72585&height=180&section=header&text=Ana%20Eliza&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%E2%80%A2%20IFMG&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
 
 ## 💜 Sobre mim
 
